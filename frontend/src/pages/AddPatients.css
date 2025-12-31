@@ -1,0 +1,56 @@
+.add-patient-page {
+  max-width: 500px;
+  margin: 2rem auto;
+  background-color: #f8f9fa;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  font-family: 'Arial', sans-serif;
+}
+
+.add-patient-page h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.add-patient-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.add-patient-form label {
+  font-weight: bold;
+  color: #555;
+}
+
+.add-patient-form input,
+.add-patient-form select {
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  transition: border 0.2s;
+}
+
+.add-patient-form input:focus,
+.add-patient-form select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.add-patient-form button {
+  padding: 0.7rem 1rem;
+  background-color: #007bff;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.add-patient-form button:hover {
+  background-color: #0056b3;
+}
